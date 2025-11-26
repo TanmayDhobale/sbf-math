@@ -1,0 +1,30 @@
+# Rust
+target/
+Cargo.lock
+**/*.rs.bk
+*.pdb
+
+# BPF build artifacts
+*.so
+*.dump
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Analysis artifacts
+*.txt
+!README.txt
+
+# Local development
+.env
+.env.local
+
+# Testing
+coverage/
+*.profraw
+*.profdata

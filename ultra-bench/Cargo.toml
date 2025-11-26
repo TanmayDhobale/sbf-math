@@ -1,0 +1,17 @@
+[package]
+name = "bench-ultra-minimal"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+# NO DEPENDENCIES
+
+[profile.release]
+overflow-checks = false
+lto = "fat"
+codegen-units = 1
+opt-level = 3
+panic = "abort"
